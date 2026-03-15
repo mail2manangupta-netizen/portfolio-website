@@ -1,0 +1,26 @@
+{% include "header.html" %}
+
+<body>
+    <div class="container pt-5 pb-5">
+        <div class="row align-items-center">
+
+            <div class="col-md-5 pb-5">
+                <img src="{{ url_for('static', filename='assets/contact_page_img.png') }}" alt="contact page image"
+                    class="px-5 img-fluid w-75">
+            </div>
+            <div class="col-md-7">
+                <h2 class="pb-5">📬 Contact Me </h2>
+                <h4 class="pb-3">If you'd like to connect or see my work:</h4>
+                <h6 class="pb-1">Email:</h6>
+                <p>example@email.com</p>
+                <h6 class="pb-1">GitHub</h6>
+                <a href="https://github.com/">github.com</a>
+            </div>
+        </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+{% include "footer.html" %}

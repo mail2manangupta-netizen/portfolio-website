@@ -1,0 +1,144 @@
+{% include "header.html" %}
+
+<body>
+    <div class="container pt-5 pb-5">
+        <div class="row align-items-center">
+
+            <div class="col-md-5 pb-5">
+                <img src="{{ url_for('static', filename='assets/password_generator_img.png') }}"
+                    alt="projects page image" class="px-5 img-fluid w-100">
+                <img src="{{ url_for('static', filename='assets/timer_img.png') }}"
+                    alt="projects page image" class="px-5 img-fluid w-100">
+                <img src="{{ url_for('static', filename='assets/email_img.png') }}"
+                    alt="projects page image" class="px-5 img-fluid w-100">
+                <img src="{{ url_for('static', filename='assets/morse_img.png') }}"
+                    alt="projects page image" class="px-5 img-fluid w-100">
+                <img src="{{ url_for('static', filename='assets/projects_image.png') }}" alt="projects page image"
+                    class="px-5 img-fluid w-100">
+            </div>
+
+            <div class="col-md-7">
+                <h2 class="pb-5">📂 Projects</h2>
+                <div>
+                    <h3>🔐 Password Generator</h3>
+                    <p>A Python program that generates strong random passwords based on user preferences such as length,
+                        numbers, symbols, and uppercase letters.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>Random Module</li>
+                        <li>Loops</li>
+                        <li>User Input</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>⏰ Pomodoro Timer</h3>
+                    <p>A productivity timer based on the Pomodoro technique that helps users focus on tasks by
+                        alternating work sessions and short breaks.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>Tkinter GUI</li>
+                        <li>Timers</li>
+                        <li>Loops</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>📧 Email Automation Tool</h3>
+                    <p>A Python script that automatically sends emails such as reminders or notifications using SMTP.
+                    </p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>SMTP Library</li>
+                        <li>Automation</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>🎮 Number Guessing Game</h3>
+                    <p>A simple command-line game where the user tries to guess a randomly generated number within a
+                        limited number of attempts.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>Conditionals</li>
+                        <li>Random Module</li>
+                        <li>Loops</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>🌤 Weather Checker</h3>
+                    <p>A small program that fetches current weather information for a city using an API.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>APIs</li>
+                        <li>JSON Handeling</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>📁 File Organizer</h3>
+                    <p>A Python automation script that sorts files in a folder into categories such as images,
+                        documents, and videos.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>File Handeling</li>
+                        <li>Automation</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>🧠 Morse Code Converter</h3>
+                    <p>A Python program that converts text into Morse code using dictionaries and loops. This project
+                        helped me understand how data structures work in Python.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>Dictionaries</li>
+                        <li>Loops</li>
+                        <li>String Manipulation</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>📊 Data Visualization Project</h3>
+                    <p>A project where I explored data visualization using Python libraries like Matplotlib. I worked
+                        with datasets and created graphs to understand trends and patterns.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>Matplotlib</li>
+                        <li>Data Analysis</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>🌐 Personal Portfolio Website</h3>
+                    <p>This website! Built to showcase my projects, skills, and journey as a developer.</p>
+                    <h4>Skills Used:</h4>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>UI Design</li>
+                    </ul>
+                </div>
+                <h5>And many more...</h5>
+                <div>
+                    <h2>🎯 Goals</h2>
+                    <h4>My current goals are:</h4>
+                    <ul>
+                        <li>Complete the 100 Days of Python course</li>
+                        <li>Improve my problem solving skills</li>
+                        <li>Build more real-world coding projects</li>
+                        <li>Learn advanced web development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+{% include "footer.html" %}

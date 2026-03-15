@@ -1,0 +1,46 @@
+{% include "header.html" %}
+
+<body>
+    <div class="container pt-5 pb-5">
+        <div class="row align-items-center">
+
+            <div class="col-md-5 pb-5">
+                <img src="{{ url_for('static', filename='assets/about_image.png') }}" alt="about page image"
+                    class="px-5 img-fluid w-75">
+            </div>
+
+            <div class="col-md-7">
+                <h2 class="pb-5">📖 About Me</h2>
+                <p>Hello! I'm Manan, a student and aspiring developer who enjoys creating things with code. I started
+                    learning programming because I was curious about how apps, websites, and software actually work
+                    behind the scenes.
+
+                    Currently I am learning Python, web development, and problem solving through code. I enjoy building
+                    small projects that help me understand programming concepts better.
+
+                    Apart from coding, I enjoy:
+
+                    <ul>
+                        <li>Reading storybooks</li>
+
+                        <li>Learning science</li>
+
+                        <li>Playing tennis</li>
+
+                        <li>Exploring technology</li>
+                    </ul>
+
+                    My goal is to become a skilled software developer and build useful tools that help people.
+                </p>
+            </div>
+
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+
+
+{% include "footer.html" %}
